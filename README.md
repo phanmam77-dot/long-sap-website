@@ -1,60 +1,27 @@
-# Long Sap - Land and People of the Borderland
+# Lóng Sập – Đất và người vùng biên
 
-A bilingual (Vietnamese / English), responsive static website prototype for introducing Long Sap, local culture, tourism and local agricultural products.
+Website tĩnh song ngữ Việt Nam / English, xuất bản bằng GitHub Pages. Nội dung được thiết kế để quản trị qua Pages CMS.
 
-## Included in this first version
+## Cấu trúc phù hợp với repository hiện tại
 
-- Responsive homepage and navigation
-- About Long Sap section
-- Tourism and culture sections
-- Local product cards (sample data)
-- Sample producer profile
-- Order enquiry form that prepares a message for copying
-- Vietnamese / English language switch
-- Basic SEO metadata
-- No paid theme, framework or build step required
+Các tệp JSON dữ liệu được đặt trực tiếp ở thư mục gốc để khớp với repository hiện tại:
 
-## Important content notes
+- `index.html`, `styles.css`, `app.js`, `config.js`: giao diện và chức năng website.
+- `products.json`: danh sách nông sản.
+- `producers.json`: hồ sơ hộ sản xuất / HTX.
+- `destinations.json`: điểm đến du lịch.
+- `stories.json`: bài viết và câu chuyện.
+- `.pages.yml`: cấu hình trường dữ liệu Pages CMS được phép chỉnh sửa.
+- `uploads/`: thư mục đích cho ảnh được tải lên qua CMS; CMS có thể tạo thư mục này khi tải ảnh đầu tiên.
 
-1. Product cards and producer profile are sample content. Replace them with verified products and real producer information only after obtaining consent.
-2. The landscape and product photographs are illustrative remote images from Unsplash. They are not represented as verified photographs of Long Sap. Replace them with locally sourced photographs for the public launch and review the applicable image licence/terms.
-3. This is an independent community website prototype, not an official government portal. Do not use official government branding or describe it as an official commune website unless formally authorized.
-4. The order form does not transmit data to a server. It creates a message that the visitor can copy and send to the seller. A real order-management system, database, seller accounts, payment gateway and shipping integration require a backend and additional setup.
-5. Replace the placeholder email link in `index.html` (`hello@example.com`) before publishing.
+## Quản trị nội dung
 
-## Run locally
+Xem `CMS_GUIDE.md` để kết nối Pages CMS. Khi lưu nội dung, CMS tạo commit trong repository; GitHub Pages triển khai lại website.
 
-Open `index.html` in a modern browser. For best results, use a local static server, such as VS Code Live Server.
+## Lưu ý
 
-## Publish free with GitHub Pages
-
-1. Create or sign in to a GitHub account at https://github.com.
-2. Create a new public repository, for example `long-sap-website`.
-3. Upload all files from this folder (`index.html`, `styles.css`, `app.js`, `config.js`, `README.md`). Keep them in the repository root.
-4. Open repository **Settings -> Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/ (root)`, then save.
-7. Wait for GitHub Pages to publish. The site will appear at a URL similar to `https://YOUR-USERNAME.github.io/long-sap-website/`.
-
-GitHub Pages is suitable for static sites. Review GitHub's current terms and limits before using it for commercial transactions.
-
-## Publish free with Cloudflare Pages
-
-1. Create an account at https://dash.cloudflare.com.
-2. Choose **Workers & Pages -> Create -> Pages -> Connect to Git**.
-3. Connect the GitHub repository containing these files.
-4. Choose no framework / static HTML. Leave the build command blank and set the output directory to `/` (or the repository root as requested by the current interface).
-5. Deploy. Cloudflare will provide a `*.pages.dev` address.
-
-## How to update content
-
-- Text and page layout: edit `index.html`.
-- Colors and responsive layout: edit `styles.css`.
-- Product cards and bilingual labels: edit the `products` array and `translations` object in `app.js`.
-- Contact configuration: edit `config.js`.
-
-For the first version, content updates are made by editing files and uploading the changed files to GitHub. This is not yet a visual CMS. A WordPress or custom admin backend can be added in a later phase.
-
-## Ownership and security
-
-Keep a copy of this source folder and the ZIP archive. Use your own GitHub / Cloudflare accounts, enable two-factor authentication, and do not share passwords. The source code in this delivery is provided for you to modify and deploy. Third-party fonts and photographs remain subject to their respective providers' terms.
+1. Sản phẩm, hộ sản xuất, điểm đến và câu chuyện hiện có là dữ liệu mẫu. Chỉ công bố thông tin thật sau khi xác minh và được người liên quan đồng ý.
+2. Ảnh minh họa không được coi là ảnh chụp xác thực tại Lóng Sập.
+3. Form đặt hàng hiện chỉ tạo nội dung để khách sao chép; chưa lưu đơn vào cơ sở dữ liệu, chưa gửi thông báo tự động, chưa xử lý thanh toán hoặc vận chuyển.
+4. Đây là website cộng đồng độc lập, không phải cổng thông tin của UBND xã nếu chưa có văn bản chấp thuận/ủy quyền.
+5. Giữ quyền sở hữu GitHub, bật xác thực hai lớp và sao lưu mã nguồn định kỳ.

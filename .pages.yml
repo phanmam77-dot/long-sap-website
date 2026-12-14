@@ -6,7 +6,7 @@ content:
   - name: products
     label: Nông sản
     type: file
-    path: data/products.json
+    path: products.json
     list: true
     fields:
       - name: id
@@ -63,7 +63,7 @@ content:
   - name: producers
     label: Hộ sản xuất và HTX
     type: file
-    path: data/producers.json
+    path: producers.json
     list: true
     fields:
       - name: id
@@ -128,7 +128,7 @@ content:
   - name: destinations
     label: Điểm đến du lịch
     type: file
-    path: data/destinations.json
+    path: destinations.json
     list: true
     fields:
       - name: id
@@ -179,7 +179,7 @@ content:
   - name: stories
     label: Bài viết và câu chuyện
     type: file
-    path: data/stories.json
+    path: stories.json
     list: true
     fields:
       - name: id
