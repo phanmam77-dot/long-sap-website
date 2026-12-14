@@ -1,0 +1,50 @@
+[
+  {
+    "id": "land-and-people",
+    "categoryVi": "ĐẤT & NGƯỜI",
+    "categoryEn": "LAND & PEOPLE",
+    "titleVi": "Một miền biên cương trong câu chuyện hôm nay",
+    "titleEn": "A borderland through today's stories",
+    "excerptVi": "Giới thiệu vùng đất, con người và những đổi thay qua góc nhìn của cộng đồng địa phương.",
+    "excerptEn": "Introduce the place, its people and local change through community perspectives.",
+    "bodyVi": "Nội dung bài viết sẽ được biên tập và xác minh cùng người dân địa phương trước khi công bố.",
+    "bodyEn": "The article will be prepared and verified with local residents before publication.",
+    "cover": "",
+    "imageUrl": "",
+    "publishedDate": "",
+    "published": true,
+    "isSample": true
+  },
+  {
+    "id": "living-culture",
+    "categoryVi": "VĂN HÓA",
+    "categoryEn": "CULTURE",
+    "titleVi": "Gìn giữ bản sắc từ những điều bình dị",
+    "titleEn": "Keeping heritage alive in everyday life",
+    "excerptVi": "Ghi chép phong tục, tri thức bản địa và câu chuyện do người dân chia sẻ.",
+    "excerptEn": "Document customs, local knowledge and stories shared by residents.",
+    "bodyVi": "Nội dung cần có sự tham gia, góp ý và đồng thuận của người kể chuyện hoặc cộng đồng liên quan.",
+    "bodyEn": "Content should be prepared with the participation, review and consent of the storyteller or relevant community.",
+    "cover": "",
+    "imageUrl": "",
+    "publishedDate": "",
+    "published": true,
+    "isSample": true
+  },
+  {
+    "id": "local-products",
+    "categoryVi": "NÔNG SẢN",
+    "categoryEn": "LOCAL PRODUCTS",
+    "titleVi": "Hành trình của một sản phẩm quê hương",
+    "titleEn": "The journey of a local product",
+    "excerptVi": "Từ mùa vụ, bàn tay người làm đến hành trình đưa sản phẩm tới khách hàng.",
+    "excerptEn": "From the growing season and producers' hands to the customer.",
+    "bodyVi": "Câu chuyện sản phẩm cần nêu đúng hộ sản xuất, địa điểm, quy trình và thông tin nguồn gốc đã kiểm chứng.",
+    "bodyEn": "A product story should accurately identify the producer, location, process and verified origin details.",
+    "cover": "",
+    "imageUrl": "",
+    "publishedDate": "",
+    "published": true,
+    "isSample": true
+  }
+]

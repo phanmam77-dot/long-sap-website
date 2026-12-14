@@ -1,0 +1,47 @@
+[
+  {
+    "id": "border-nature",
+    "nameVi": "Thiên nhiên vùng biên",
+    "nameEn": "Borderland landscapes",
+    "descriptionVi": "Núi rừng, mây trời và những cung đường gợi cảm hứng khám phá. Cần bổ sung ảnh và thông tin điểm đến đã xác minh tại Lóng Sập.",
+    "descriptionEn": "Mountains, clouds and scenic roads invite exploration. Add verified destination details and photographs from Long Sap.",
+    "categoryVi": "Thiên nhiên",
+    "categoryEn": "Nature",
+    "cover": "",
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85",
+    "noteVi": "Ảnh minh họa, chưa xác nhận là ảnh chụp tại địa điểm cụ thể ở Lóng Sập.",
+    "noteEn": "Illustrative image, not confirmed as a photograph of a specific place in Long Sap.",
+    "published": true,
+    "isSample": true
+  },
+  {
+    "id": "village-life",
+    "nameVi": "Nhịp sống bản làng",
+    "nameEn": "Village life",
+    "descriptionVi": "Gặp gỡ con người và tìm hiểu đời sống thường ngày qua những câu chuyện được chia sẻ với sự đồng ý của cộng đồng.",
+    "descriptionEn": "Meet local people and learn about everyday life through stories shared with the community's consent.",
+    "categoryVi": "Cộng đồng",
+    "categoryEn": "Community",
+    "cover": "",
+    "imageUrl": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85",
+    "noteVi": "Ảnh minh họa, cần thay bằng tư liệu thực tế.",
+    "noteEn": "Illustrative image; replace with authentic local material.",
+    "published": true,
+    "isSample": true
+  },
+  {
+    "id": "border-journey",
+    "nameVi": "Hành trình vùng biên",
+    "nameEn": "A borderland journey",
+    "descriptionVi": "Tìm hiểu câu chuyện giao lưu, kết nối và đời sống nơi biên giới. Thông tin tham quan cần được kiểm tra trước khi đăng.",
+    "descriptionEn": "Explore stories of exchange, connection and life along the border. Visitor information must be checked before publication.",
+    "categoryVi": "Vùng biên",
+    "categoryEn": "Borderland",
+    "cover": "",
+    "imageUrl": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85",
+    "noteVi": "Ảnh minh họa, cần thay bằng tư liệu thực tế.",
+    "noteEn": "Illustrative image; replace with authentic local material.",
+    "published": true,
+    "isSample": true
+  }
+]

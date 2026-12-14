@@ -1,0 +1,237 @@
+media:
+  input: uploads
+  output: uploads
+
+content:
+  - name: products
+    label: Nông sản
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - name: id
+        label: Mã sản phẩm
+        type: string
+        required: true
+      - name: nameVi
+        label: Tên sản phẩm (Tiếng Việt)
+        type: string
+        required: true
+      - name: nameEn
+        label: Product name (English)
+        type: string
+      - name: descriptionVi
+        label: Mô tả (Tiếng Việt)
+        type: text
+      - name: descriptionEn
+        label: Description (English)
+        type: text
+      - name: categoryVi
+        label: Danh mục (Tiếng Việt)
+        type: string
+      - name: categoryEn
+        label: Category (English)
+        type: string
+      - name: price
+        label: Giá bán (VND; 0 = liên hệ)
+        type: number
+      - name: unit
+        label: Đơn vị tính
+        type: string
+      - name: cover
+        label: Ảnh sản phẩm
+        type: image
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: imageUrl
+        label: Ảnh minh họa dự phòng (không cần sửa)
+        type: string
+        hidden: true
+      - name: producerId
+        label: Mã hộ sản xuất
+        type: string
+      - name: published
+        label: Hiển thị trên website
+        type: boolean
+      - name: isSample
+        label: Là dữ liệu minh họa
+        type: boolean
+      - name: verified
+        label: Đã xác minh thông tin
+        type: boolean
+
+  - name: producers
+    label: Hộ sản xuất và HTX
+    type: file
+    path: data/producers.json
+    list: true
+    fields:
+      - name: id
+        label: Mã hộ/HTX
+        type: string
+        required: true
+      - name: nameVi
+        label: Tên hộ/HTX (Tiếng Việt)
+        type: string
+        required: true
+      - name: nameEn
+        label: Producer name (English)
+        type: string
+      - name: introVi
+        label: Giới thiệu (Tiếng Việt)
+        type: text
+      - name: introEn
+        label: Introduction (English)
+        type: text
+      - name: villageVi
+        label: Bản (Tiếng Việt)
+        type: string
+      - name: villageEn
+        label: Village (English)
+        type: string
+      - name: phone
+        label: Số điện thoại công khai
+        type: string
+      - name: zalo
+        label: Zalo công khai
+        type: string
+      - name: cover
+        label: Ảnh đại diện
+        type: image
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: imageUrl
+        label: Ảnh dự phòng
+        type: string
+        hidden: true
+      - name: tagsVi
+        label: Nhãn (Tiếng Việt)
+        type: string
+        list: true
+      - name: tagsEn
+        label: Tags (English)
+        type: string
+        list: true
+      - name: published
+        label: Hiển thị hồ sơ
+        type: boolean
+      - name: isSample
+        label: Là hồ sơ minh họa
+        type: boolean
+      - name: consentConfirmed
+        label: Đã có sự đồng ý của chủ hộ
+        type: boolean
+      - name: showContact
+        label: Cho phép công khai liên hệ
+        type: boolean
+
+  - name: destinations
+    label: Điểm đến du lịch
+    type: file
+    path: data/destinations.json
+    list: true
+    fields:
+      - name: id
+        label: Mã điểm đến
+        type: string
+        required: true
+      - name: nameVi
+        label: Tên điểm đến (Tiếng Việt)
+        type: string
+        required: true
+      - name: nameEn
+        label: Destination name (English)
+        type: string
+      - name: descriptionVi
+        label: Giới thiệu (Tiếng Việt)
+        type: text
+      - name: descriptionEn
+        label: Description (English)
+        type: text
+      - name: categoryVi
+        label: Nhóm (Tiếng Việt)
+        type: string
+      - name: categoryEn
+        label: Category (English)
+        type: string
+      - name: cover
+        label: Ảnh điểm đến
+        type: image
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: imageUrl
+        label: Ảnh minh họa dự phòng (không cần sửa)
+        type: string
+        hidden: true
+      - name: noteVi
+        label: Ghi chú xác minh (Tiếng Việt)
+        type: text
+      - name: noteEn
+        label: Verification note (English)
+        type: text
+      - name: published
+        label: Hiển thị trên website
+        type: boolean
+      - name: isSample
+        label: Là dữ liệu minh họa
+        type: boolean
+
+  - name: stories
+    label: Bài viết và câu chuyện
+    type: file
+    path: data/stories.json
+    list: true
+    fields:
+      - name: id
+        label: Mã bài viết
+        type: string
+        required: true
+      - name: categoryVi
+        label: Chuyên mục (Tiếng Việt)
+        type: string
+      - name: categoryEn
+        label: Category (English)
+        type: string
+      - name: titleVi
+        label: Tiêu đề (Tiếng Việt)
+        type: string
+        required: true
+      - name: titleEn
+        label: Title (English)
+        type: string
+      - name: excerptVi
+        label: Tóm tắt (Tiếng Việt)
+        type: text
+      - name: excerptEn
+        label: Excerpt (English)
+        type: text
+      - name: bodyVi
+        label: Nội dung (Tiếng Việt)
+        type: rich-text
+      - name: bodyEn
+        label: Content (English)
+        type: rich-text
+      - name: cover
+        label: Ảnh bìa
+        type: image
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: imageUrl
+        label: Ảnh dự phòng
+        type: string
+        hidden: true
+      - name: publishedDate
+        label: Ngày đăng
+        type: date
+      - name: published
+        label: Hiển thị trên website
+        type: boolean
+      - name: isSample
+        label: Là nội dung minh họa
+        type: boolean
+
+settings:
+  content:
+    merge: true
+  commit:
+    identity: user

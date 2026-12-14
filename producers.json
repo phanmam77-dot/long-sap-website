@@ -1,0 +1,21 @@
+[
+  {
+    "id": "sample-producer",
+    "nameVi": "Hộ sản xuất địa phương",
+    "nameEn": "Local producer household",
+    "introVi": "Đây là hồ sơ minh họa. Chỉ thay bằng tên, câu chuyện và thông tin liên hệ của hộ sản xuất sau khi đã được chủ hộ đồng ý.",
+    "introEn": "This is a sample profile. Replace it with a producer's name, story and contact details only after obtaining their consent.",
+    "villageVi": "Chưa cập nhật bản",
+    "villageEn": "Village to be confirmed",
+    "phone": "",
+    "zalo": "",
+    "cover": "",
+    "imageUrl": "",
+    "tagsVi": ["Nông sản địa phương", "Kết nối trực tiếp"],
+    "tagsEn": ["Local produce", "Direct connection"],
+    "published": true,
+    "isSample": true,
+    "consentConfirmed": false,
+    "showContact": false
+  }
+]

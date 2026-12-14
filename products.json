@@ -1,0 +1,53 @@
+[
+  {
+    "id": "seasonal",
+    "nameVi": "Nông sản theo mùa",
+    "nameEn": "Seasonal produce",
+    "descriptionVi": "Sản phẩm theo mùa vụ do các hộ địa phương giới thiệu. Thông tin cụ thể sẽ được cập nhật sau khi xác minh.",
+    "descriptionEn": "Seasonal produce introduced by local households. Specific details will be added after verification.",
+    "categoryVi": "Theo mùa",
+    "categoryEn": "Seasonal",
+    "price": 0,
+    "unit": "",
+    "cover": "",
+    "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=85",
+    "producerId": "",
+    "published": true,
+    "isSample": true,
+    "verified": false
+  },
+  {
+    "id": "processed",
+    "nameVi": "Nông sản chế biến",
+    "nameEn": "Processed local foods",
+    "descriptionVi": "Các sản phẩm sơ chế, chế biến và đóng gói tại địa phương. Danh mục minh họa, chưa phải thông tin chào bán cụ thể.",
+    "descriptionEn": "Locally prepared, processed and packaged products. This is an illustrative category, not a verified product listing.",
+    "categoryVi": "Chế biến",
+    "categoryEn": "Processed",
+    "price": 0,
+    "unit": "",
+    "cover": "",
+    "imageUrl": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85",
+    "producerId": "",
+    "published": true,
+    "isSample": true,
+    "verified": false
+  },
+  {
+    "id": "specialty",
+    "nameVi": "Đặc sản bản địa",
+    "nameEn": "Regional specialties",
+    "descriptionVi": "Đặc sản và sản phẩm mang câu chuyện của vùng đất. Vui lòng bổ sung sản phẩm thực tế và thông tin nguồn gốc đã xác minh.",
+    "descriptionEn": "Regional specialties with a story rooted in the land. Add real products and verified origin details before selling.",
+    "categoryVi": "Đặc sản",
+    "categoryEn": "Specialty",
+    "price": 0,
+    "unit": "",
+    "cover": "",
+    "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85",
+    "producerId": "",
+    "published": true,
+    "isSample": true,
+    "verified": false
+  }
+]
