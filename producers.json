@@ -1,18 +1,24 @@
 [
   {
-    "id": "sample-producer",
-    "nameVi": "Hộ sản xuất địa phương",
-    "nameEn": "Local producer household",
-    "introVi": "Đây là hồ sơ minh họa. Chỉ thay bằng tên, câu chuyện và thông tin liên hệ của hộ sản xuất sau khi đã được chủ hộ đồng ý.",
-    "introEn": "This is a sample profile. Replace it with a producer's name, story and contact details only after obtaining their consent.",
-    "villageVi": "Chưa cập nhật bản",
-    "villageEn": "Village to be confirmed",
+    "id": "ho-san-xuat-mau-01",
+    "nameVi": "Bạn là người làm ra sản phẩm tại Lóng Sập?",
+    "nameEn": "Are you a producer in Long Sap?",
+    "introVi": "Website đang mở lời mời hộ gia đình, tổ hợp tác và hợp tác xã gửi thông tin để xây dựng hồ sơ giới thiệu miễn phí. Hãy chia sẻ sản phẩm, câu chuyện sản xuất và hình ảnh thật. Ban quản trị sẽ liên hệ xác minh trước khi công khai hồ sơ.",
+    "introEn": "We invite households, producer groups and cooperatives to submit information for a free profile. Share your products, production story and authentic photographs. The website team will verify the details before publication.",
+    "villageVi": "Đăng ký giới thiệu hộ sản xuất / HTX",
+    "villageEn": "Register a producer or cooperative profile",
     "phone": "",
     "zalo": "",
     "cover": "",
-    "imageUrl": "",
-    "tagsVi": ["Nông sản địa phương", "Kết nối trực tiếp"],
-    "tagsEn": ["Local produce", "Direct connection"],
+    "imageUrl": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85",
+    "tagsVi": [
+      "Mời đăng ký",
+      "Xác minh trước khi công khai"
+    ],
+    "tagsEn": [
+      "Applications welcome",
+      "Verified before publication"
+    ],
     "published": true,
     "isSample": true,
     "consentConfirmed": false,

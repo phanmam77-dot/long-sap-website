@@ -1,27 +1,38 @@
 # Lóng Sập – Đất và người vùng biên
 
-Website tĩnh song ngữ Việt Nam / English, xuất bản bằng GitHub Pages. Nội dung được thiết kế để quản trị qua Pages CMS.
+Website tĩnh song ngữ Việt – Anh, triển khai bằng GitHub Pages và quản trị nội dung qua Pages CMS.
 
-## Cấu trúc phù hợp với repository hiện tại
+## Các tệp chính
 
-Các tệp JSON dữ liệu được đặt trực tiếp ở thư mục gốc để khớp với repository hiện tại:
+- `index.html`, `styles.css`, `app.js`: giao diện, responsive và chức năng.
+- `products.json`: danh mục nông sản và hồ sơ sản phẩm.
+- `producers.json`: hồ sơ hộ sản xuất/HTX và lời mời đăng ký.
+- `destinations.json`: nội dung khám phá vùng biên, văn hóa và du lịch.
+- `stories.json`: bài viết dài song ngữ, có nguồn tham khảo và trình đọc chi tiết.
+- `.pages.yml`: cấu hình 4 danh mục trong Pages CMS.
+- `uploads/`: thư mục ảnh do quản trị viên tải lên.
 
-- `index.html`, `styles.css`, `app.js`, `config.js`: giao diện và chức năng website.
-- `products.json`: danh sách nông sản.
-- `producers.json`: hồ sơ hộ sản xuất / HTX.
-- `destinations.json`: điểm đến du lịch.
-- `stories.json`: bài viết và câu chuyện.
-- `.pages.yml`: cấu hình trường dữ liệu Pages CMS được phép chỉnh sửa.
-- `uploads/`: thư mục đích cho ảnh được tải lên qua CMS; CMS có thể tạo thư mục này khi tải ảnh đầu tiên.
+## Điểm đã hoàn thiện trong gói này
 
-## Quản trị nội dung
+1. Biên tập lại 4 bộ dữ liệu JSON theo cùng một giọng văn, có nội dung tiếng Việt và tiếng Anh.
+2. Bổ sung bài viết dài về vùng biên, văn hóa cộng đồng, chợ phiên, nông sản minh bạch và du lịch có trách nhiệm.
+3. Bổ sung cửa sổ đọc toàn văn bài viết, hỗ trợ tiêu đề, đoạn văn, danh sách và liên kết nguồn.
+4. Bổ sung hồ sơ mời hộ sản xuất/HTX đăng ký; không tự tạo thông tin cá nhân hoặc số liên hệ.
+5. Phân biệt rõ dữ liệu mẫu, thông tin đã xác minh và ảnh minh họa.
+6. Cập nhật hướng dẫn Pages CMS để quản trị viên biết cách cập nhật và kiểm tra nội dung.
 
-Xem `CMS_GUIDE.md` để kết nối Pages CMS. Khi lưu nội dung, CMS tạo commit trong repository; GitHub Pages triển khai lại website.
+## Cách cập nhật lên GitHub
 
-## Lưu ý
+1. Giải nén gói ZIP.
+2. Mở repository `phanmam77-dot/long-sap-website` trên GitHub.
+3. Tải các tệp/thư mục trong `long-sap-website-main` lên repository, ghi đè tệp cùng tên ở nhánh `main`.
+4. Giữ nguyên cấu trúc thư mục gốc; không tạo thêm một lớp thư mục `long-sap-website-main` bên trong repository.
+5. Chờ GitHub Pages triển khai và kiểm tra website trên điện thoại, máy tính, cả VI/EN.
 
-1. Sản phẩm, hộ sản xuất, điểm đến và câu chuyện hiện có là dữ liệu mẫu. Chỉ công bố thông tin thật sau khi xác minh và được người liên quan đồng ý.
-2. Ảnh minh họa không được coi là ảnh chụp xác thực tại Lóng Sập.
-3. Form đặt hàng hiện chỉ tạo nội dung để khách sao chép; chưa lưu đơn vào cơ sở dữ liệu, chưa gửi thông báo tự động, chưa xử lý thanh toán hoặc vận chuyển.
-4. Đây là website cộng đồng độc lập, không phải cổng thông tin của UBND xã nếu chưa có văn bản chấp thuận/ủy quyền.
-5. Giữ quyền sở hữu GitHub, bật xác thực hai lớp và sao lưu mã nguồn định kỳ.
+Chi tiết quản trị: xem `CMS_GUIDE.md`.
+
+## Minh bạch dữ liệu
+
+Một số nội dung sản phẩm và cảnh quan vẫn được đánh dấu là mẫu vì chưa có hồ sơ nhà cung cấp/ảnh thực địa đã xác minh. Các thông tin về cửa khẩu, sự kiện và văn hóa được biên tập từ nguồn công khai được dẫn trong bài. Cần cập nhật tư liệu địa phương và sự đồng thuận của người dân trước khi quảng bá hồ sơ cá nhân hoặc dịch vụ cụ thể.
+
+Biểu mẫu đặt hàng hiện chưa gửi đơn tự động và chưa tích hợp thanh toán/vận chuyển. Website là dự án cộng đồng độc lập, không phải cổng thông tin chính thức của cơ quan nhà nước nếu chưa được ủy quyền.
